@@ -34,7 +34,7 @@ jogo/
 ├── fase_3.py                   # Fase 3 do Jogo  
 ├── fase_4.py                   # Fase 4 do Jogo
 └── ferramentas/                # Ferramentas
-    └── principal.py            # Constantes (cores, tamanhos, sons)
+    └── constantes.py            # Constantes (cores, tamanhos, sons)
 ```
 ## 3. Etapas de Entrega (Cronograma detalhado)  
 ### Etapa 1: Protótipo Básico (Semana 1-4)  
