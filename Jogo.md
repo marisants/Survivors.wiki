@@ -14,10 +14,10 @@
 O jogo é um jogo de fases criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
 ### 2.1 Funcionalidades Principais
 * Motor do Jogo:  
-    - geração de obstáculos (bolinhas de papel, bancos, aves, pedras).
+    - geração de obstáculos (bolinhas de papel, bancos, aves, pedras, etc).
     - movimentação (pular e abaixar)
     - detecção de colisões e fim de fase.
-    - sistema de pontuação e crescimento gradual da dificuldade.
+    - aumento gradual da velocidade/dificuldade
     - Comando de voz ().  
 * Interface Gráfica:  
     - Renderização do grid () e obstáculos.  
@@ -34,7 +34,7 @@ jogo/
 ├── fase_3.py                   # Fase 3 do Jogo  
 ├── fase_4.py                   # Fase 4 do Jogo
 └── ferramentas/                # Ferramentas
-    └── constantes.py            # Constantes (cores, tamanhos, sons)
+    └── constantes.py           # Constantes (cores, tamanhos, sons)
 ```
 ## 3. Etapas de Entrega (Cronograma detalhado)  
 ### Etapa 1: Protótipo Básico (Semana 1-4)  
