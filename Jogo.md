@@ -39,12 +39,12 @@ jogo/
 ## 3. Etapas de Entrega (Cronograma detalhado)  
 ### Etapa 1: Protótipo Básico (Semana 1-4)  
 * Configuração do ambiente (Python 3.12.10, Pygame 2.6.1).  
-* Estrutura inicial do projeto (Tela inicial do Jogo e tela de fases (mapa)).
+* Estrutura inicial do projeto (Tela inicial do Jogo, tela de fases (mapa), tela de personagens).
 * Obstáculos
 * Implementação do grid e renderização básica.
 ### Etapa 2: Lógica do Jogo (Semana 5-8)  
 * Personagens completos (com todas as movimentações implementadas).
-* Colisões e limite de tala.
+* Colisões e limite de tela.
 * aumento progressivo da velocidade do background.
 * background de todas as fases renderizados
 ### Etapa 3: Desenvolvimento das fases (Semana 9-12)
