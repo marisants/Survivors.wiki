@@ -11,17 +11,17 @@
 
 ## 2. Descrição prévia do projeto:
 **O que é o jogo?**  
-O jogo é um jogo de fases criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
+O jogo é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
 ### 2.1 Funcionalidades Principais
 * Motor do Jogo:  
     - geração de obstáculos (bolinhas de papel, bancos, aves, pedras, etc).
     - movimentação (pular e abaixar)
     - detecção de colisões e fim de fase.
     - aumento gradual da velocidade/dificuldade
-    - Comando de voz ().  
+    - Comando de voz.  
 * Interface Gráfica:  
-    - Renderização do grid () e obstáculos.  
-    - Telas de início/game over/ mapa de fases  
+    - Renderização do grid e obstáculos.  
+    - Telas de: início, game over, mapa de fases  
 * Extras:
     - Efeitos sonoros (game over, movimentação, mudança de fase, finalização do jogo)  
 ### 2.2 Arquitetura do Código  
@@ -30,7 +30,7 @@ jogo/
 ├── principal.py                # Ponto de entrada (inicialização do Jogo)  
 ├── fase_1.py                   # Fase 1 do Jogo   
 ├── fase_2.py                   # Fase 2 do Jogo
-|   └── peca.py                 # easter egg (fase peça)                    
+|   └── easter_egg.py           # easter egg                   
 ├── fase_3.py                   # Fase 3 do Jogo  
 ├── fase_4.py                   # Fase 4 do Jogo
 └── ferramentas/                # Ferramentas
@@ -49,10 +49,10 @@ jogo/
 * background de todas as fases renderizados
 ### Etapa 3: Desenvolvimento das fases (Semana 9-12)
 * Geração de osbstáculos na tela 
-* implementação de efeitos sonoros
 * Easter egg
 ### Etapa 4: Comando de voz (Semana 13-16)
-* implementação de comando de voz na movimentação do personagem em todas as fases
+* implementação de comando de voz  
+* implementação de efeitos sonoros
 ### Etapa 5: Polimento ( semana 17-20)
 * telas auxiliares ( fase finalizada, game over, história do jogo, conclusão do jogo)
 * música de fundo
