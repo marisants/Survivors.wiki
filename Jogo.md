@@ -1,4 +1,4 @@
-# Documentação do Projeto:  em Python com Pygame
+# Documentação do Projeto: Jogo Survivors em Python com Pygame
 
 ## 1. Visão Geral:
 
