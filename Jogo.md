@@ -3,7 +3,7 @@
 ## 1. Visão Geral:
 
 **Tecnologia Utilizada**: Python (3.12.10) + Pygame (2.6.1)   
-**Descrição**: Implementação do jogo utilizando a biblioteca Pygame para renderização gráfica e lógica do jogo.  
+**Descrição**: Implementação de um jogo utilizando a biblioteca Pygame para renderização gráfica e lógica do jogo.  
 **Objetivo**: Criar uma versão funcional e modular do jogo com recursos básicos (controle da personagem, fases) e aberta a melhorias.
 
 ***
@@ -11,7 +11,7 @@
 
 ## 2. Descrição prévia do projeto:
 **O que é o jogo?**  
-O jogo é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
+O Survivors é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
 ### 2.1 Funcionalidades Principais
 * Motor do Jogo:  
     - geração de obstáculos (bolinhas de papel, bancos, aves, pedras, etc).
@@ -26,7 +26,7 @@ O jogo é um jogo de fases com aumento gradual de velocidade criado em 2025 por 
     - Efeitos sonoros (game over, movimentação, mudança de fase, finalização do jogo)  
 ### 2.2 Arquitetura do Código  
 ```  
-jogo/  
+Survivors/  
 ├── principal.py                # Ponto de entrada (inicialização do Jogo)  
 ├── fase_1.py                   # Fase 1 do Jogo   
 ├── fase_2.py                   # Fase 2 do Jogo
