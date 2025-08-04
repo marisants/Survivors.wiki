@@ -11,7 +11,7 @@
 
 ## 2. Descrição prévia do projeto:
 **O que é o jogo?**  
-O Survivors é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos e Arthur Vinícius Medeiros. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
+O Survivors é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva, Mariana Sâmara Azevedo Santos e Arthur Vinícius Medeiros. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
 ### 2.1 Funcionalidades Principais
 * Motor do Jogo:  
     - geração de obstáculos (bolinhas de papel, bancos, aves, pedras, etc).
