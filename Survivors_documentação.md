@@ -11,7 +11,7 @@
 
 ## 2. Descrição prévia do projeto:
 **O que é o jogo?**  
-O Survivors é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
+O Survivors é um jogo de fases com aumento gradual de velocidade criado em 2025 por Wemylly Joice Dutra Saraiva e Mariana Sâmara Azevedo Santos e Arthur Vinícius Medeiros. O objetivo é desviar dos obstáculos (que surgem aleatoriamente na tela) até alcançar o próximo estágio e chegar cada vez mais perto da formatura.
 ### 2.1 Funcionalidades Principais
 * Motor do Jogo:  
     - geração de obstáculos (bolinhas de papel, bancos, aves, pedras, etc).
@@ -39,17 +39,17 @@ Survivors/
 ## 3. Etapas de Entrega (Cronograma detalhado)  
 ### Etapa 1: Protótipo Básico (Semana 1-4)  
 * Configuração do ambiente (Python 3.12.10, Pygame 2.6.1).  
-* Estrutura inicial do projeto (Tela inicial do Jogo, tela de fases (mapa), tela de personagens).
-* Obstáculos
+* Estrutura inicial do projeto (Tela inicial do Jogo e fundo das fases).
 * Implementação do grid e renderização básica.
 ### Etapa 2: Lógica do Jogo (Semana 5-8)  
-* Personagens completos (com todas as movimentações implementadas).
-* Colisões e limite de tela.
+* Personagens completos (com pelo menos alguma movimentação implementada).
 * aumento progressivo da velocidade do background.
-* background de todas as fases renderizados
+* background de todas as fases renderizados.
 ### Etapa 3: Desenvolvimento das fases (Semana 9-12)
 * Geração de osbstáculos na tela 
 * Easter egg
+* colisões e limite de tela
+* obstáculos 
 ### Etapa 4: Comando de voz (Semana 13-16)
 * implementação de comando de voz  
 * implementação de efeitos sonoros
