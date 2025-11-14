@@ -47,15 +47,16 @@ Survivors/
 * background de todas as fases renderizados.
 ### Etapa 3: Desenvolvimento das fases (Semana 9-12)
 * Geração de osbstáculos na tela 
-* Easter egg
 * colisões e limite de tela
-* obstáculos 
-### Etapa 4: Comando de voz (Semana 13-16)
-* implementação de comando de voz  
+* obstaculos
+### Etapa 4: Termino das fases (Semana 13-16) 
 * implementação de efeitos sonoros
+* Sistema de pontuação
 ### Etapa 5: Polimento ( semana 17-20)
+* implementação de comando de voz 
 * telas auxiliares ( fase finalizada, game over, história do jogo, conclusão do jogo)
 * música de fundo
+* Easter egg
 * implementação e renderização das telas auxiliares
 ### Etapa 6: Testes e Entrega Final (Semana 21-24)
 * Testes de usabilidade (feedback dos jogadores).
